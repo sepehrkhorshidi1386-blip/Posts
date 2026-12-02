@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer components{
+    .inp{
+        @apply border border-gray-100 shadow bg-gray-50 rounded-md  px-3
+    }
+    
+}
